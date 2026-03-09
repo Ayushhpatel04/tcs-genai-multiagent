@@ -151,11 +151,11 @@ The database comes pre-loaded with:
 
 ## 📹 Demo Video
 
-[Demo Video Link](YOUR_DEMO_VIDEO_URL)
+[Demo Video Link](https://drive.google.com/file/d/1PT_yrzfQMzA3if4wmBi629UHuVHGI9qU/view?usp=drive_link)
 
 ## 👤 Author
 
 **Ayush Patel**  
 Master of Applied Computer Science — Concordia University  
 📧 aayushhpatel04@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) | [GitHub](https://github.com/YOUR_GITHUB)
+🔗 [LinkedIn](https://www.linkedin.com/in/ayushpatel04) | [GitHub](https://github.com/Ayushhpatel04)
